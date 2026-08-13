@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rizwan Repair & Service | Govindpuram Ghaziabad</title>
+
+    <meta name="description"
+        content="Rizwan Repair & Service - AC, Fridge, Cooler, Mixer और Home Appliances की Repair & Service. Govindpuram, Ghaziabad.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f8fc;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #071e3d;
+            color: white;
+            padding: 15px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #00bfff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00bfff;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #071e3d, #075985);
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            font-size: 21px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .call-btn {
+            background: #ffffff;
+            color: #071e3d;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+        }
+
+        /* SECTION */
+        section {
+            padding: 70px 6%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: #071e3d;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        /* SERVICES */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            color: #075985;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .small-btn {
+            background: #075985;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        /* ABOUT */
+        .about {
+            background: white;
+        }
+
+        .about-box {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-box h2 {
+            color: #071e3d;
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .about-box p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        /* WHY US */
+        .why-us {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .why-card {
+            background: white;
+            padding: 25px 15px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+        }
+
+        .why-card .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .why-card h3 {
+            color: #075985;
+            margin-bottom: 8px;
+        }
+
+        /* HOME SERVICE */
+        .home-service {
+            background: linear-gradient(135deg, #075985, #0f172a);
+            color: white;
+            text-align: center;
+        }
+
+        .home-service h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .home-service p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: white;
+        }
+
+        .contact-box {
+            max-width: 900px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .contact-card {
+            padding: 30px 15px;
+            text-align: center;
+            background: #f5f8fc;
+            border-radius: 12px;
+        }
+
+        .contact-card .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .contact-card h3 {
+            color: #071e3d;
+            margin-bottom: 8px;
+        }
+
+        .contact-card a {
+            color: #075985;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #071e3d;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer h2 {
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            color: #dbeafe;
+        }
+
+        /* FLOATING WHATSAPP */
+        .floating-whatsapp {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #25D366;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 32px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            z-index: 999;
+        }
+
+        /* MOBILE */
+        @media (max-width: 900px) {
+
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .services {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .why-us {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-box {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 550px) {
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+
+            .why-us {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 80vh;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .section-title h2 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            Rizwan <span>Repair & Service</span>
+        </div>
+
+        <nav>
+            <a href="#home">होम</a>
+            <a href="#services">सर्विस</a>
+            <a href="#about">हमारे बारे में</a>
+            <a href="#contact">संपर्क</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                <span>Rizwan</span> Repair & Service
+            </h1>
+
+            <p>
+                AC, Fridge, Cooler, Mixer और अन्य Home Appliances की
+                भरोसेमंद Repair & Service
+            </p>
+
+            <div class="buttons">
+
+                <a class="btn call-btn"
+                   href="tel:7983295584">
+                    📞 अभी Call करें
+                </a>
+
+                <a class="btn whatsapp-btn"
+                   href="https://wa.me/917983295584?text=Namaste%20Rizwan%20Ji,%20mujhe%20appliance%20repair%20service%20chahiye."
+                   target="_blank">
+                    💬 WhatsApp पर बुक करें
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section id="services">
+
+        <div class="section-title">
+
+            <h2>हमारी Services</h2>
+
+            <p>
+                आपके घर के जरूरी appliances की Repair & Service
+            </p>
+
+        </div>
+
+
+        <div class="services">
+
+            <!-- AC -->
+            <div class="service-card">
+
+                <div class="service-icon">❄️</div>
+
+                <h3>AC Repair</h3>
+
+                <p>
+                    AC Cooling Problem, Gas, Water Leakage,
+                    General Service और अन्य Repair.
+                </p>
+
+                <a class="small-btn"
+                   href="tel:7983295584">
+                    Service Book करें
+                </a>
+
+            </div>
+
+
+            <!-- FRIDGE -->
+            <div class="service-card">
+
+                <div class="service-icon">🧊</div>
+
+                <h3>Fridge Repair</h3>
+
+                <p>
+                    Cooling Problem, Compressor, Gas और
+                    अन्य Fridge Repair Service.
+                </p>
+
+                <a class="small-btn"
+                   href="tel:7983295584">
+                    Service Book करें
+                </a>
+
+            </div>
+
+
+            <!-- COOLER -->
+            <div class="service-card">
+
+                <div class="service-icon">🌬️</div>
+
+                <h3>Cooler Repair</h3>
+
+                <p>
+                    Cooler Motor, Pump, Fan और Cooling
+                    से जुड़ी समस्याओं की Repair.
+                </p>
+
+                <a class="small-btn"
+                   href="tel:7983295584">
+                    Service Book करें
+                </a>
+
+            </div>
+
+
+            <!-- MIXER -->
+            <div class="service-card">
+
+                <div class="service-icon">🥤</div>
+
+                <h3>Mixer Repair</h3>
+
+                <p>
+                    Mixer Grinder की Motor, Switch और
+                    अन्य समस्याओं की Repair.
+                </p>
+
+                <a class="small-btn"
+                   href="tel:7983295584">
+                    Service Book करें
+                </a>
+
+            </div>
+
+
+            <!-- FAN -->
+            <div class="service-card">
+
+                <div class="service-icon">🌀</div>
+
+                <h3>Fan Repair</h3>
+
+                <p>
+                    Ceiling Fan, Table Fan और अन्य Fan की
+                    Repair & Service.
+                </p>
+
+                <a class="small-btn"
+                   href="tel:7983295584">
+                    Service Book करें
+                </a>
+
+            </div>
+
+
+            <!-- OTHER -->
+            <div class="service-card">
+
+                <div class="service-icon">🔧</div>
+
+                <h3>Other Appliances</h3>
+
+                <p>
+                    अन्य Home Appliances की Repair के लिए
+                    हमसे संपर्क करें.
+                </p>
+
+                <a class="small-btn"
+                   href="tel:7983295584">
+                    जानकारी लें
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div class="about-box">
+
+            <h2>Rizwan Repair & Service</h2>
+
+            <p>
+                हम AC, Fridge, Cooler, Mixer, Fan और अन्य
+                Home Appliances की Repair एवं Service का काम करते हैं।
+                हमारा उद्देश्य सही Service, उचित काम और ग्राहक की
+                संतुष्टि प्रदान करना है।
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY US -->
+    <section>
+
+        <div class="section-title">
+
+            <h2>हमें क्यों चुनें?</h2>
+
+            <p>आपके Appliance की Service के लिए भरोसेमंद विकल्प</p>
+
+        </div>
+
+
+        <div class="why-us">
+
+            <div class="why-card">
+
+                <div class="icon">🔧</div>
+
+                <h3>Repair Service</h3>
+
+                <p>
+                    विभिन्न Home Appliances की Repair.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">🏠</div>
+
+                <h3>Home Service</h3>
+
+                <p>
+                    जरूरत के अनुसार Home Service के लिए संपर्क करें।
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">📞</div>
+
+                <h3>Easy Booking</h3>
+
+                <p>
+                    Call या WhatsApp से संपर्क करें।
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="icon">⭐</div>
+
+                <h3>भरोसेमंद Service</h3>
+
+                <p>
+                    ग्राहक की संतुष्टि हमारी प्राथमिकता है।
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOME SERVICE -->
+    <section class="home-service">
+
+        <h2>🏠 Home Appliance Service चाहिए?</h2>
+
+        <p>
+            AC, Fridge, Cooler, Mixer या अन्य Appliance में
+            समस्या है तो अभी संपर्क करें।
+        </p>
+
+        <div class="buttons">
+
+            <a class="btn call-btn"
+               href="tel:7983295584">
+                📞 7983295584
+            </a>
+
+            <a class="btn whatsapp-btn"
+               href="https://wa.me/917983295584?text=Namaste%20Rizwan%20Ji,%20mujhe%20home%20service%20chahiye."
+               target="_blank">
+                💬 WhatsApp करें
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+
+            <h2>Contact करें</h2>
+
+            <p>Service के लिए हमसे संपर्क करें</p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <div class="contact-card">
+
+                <div class="icon">📞</div>
+
+                <h3>Phone</h3>
+
+                <a href="tel:7983295584">
+                    7983295584
+                </a>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="icon">💬</div>
+
+                <h3>WhatsApp</h3>
+
+                <a href="https://wa.me/917983295584"
+                   target="_blank">
+                    WhatsApp पर संपर्क करें
+                </a>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="icon">📍</div>
+
+                <h3>पता</h3>
+
+                <p>
+                    Govindpuram,<br>
+                    Ghaziabad, Uttar Pradesh
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Rizwan Repair & Service</h2>
+
+        <p>
+            AC • Fridge • Cooler • Mixer • Fan • Home Appliances
+        </p>
+
+        <p>
+            © 2026 Rizwan Repair & Service. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP -->
+    <a class="floating-whatsapp"
+       href="https://wa.me/917983295584"
+       target="_blank"
+       title="WhatsApp करें">
+        💬
+    </a>
+
+
+</body>
+</html>
